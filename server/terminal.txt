@@ -1,0 +1,7 @@
+// terminal 1 -- server
+cd "e:/MY DOWNLOADS/Car Rental App/server"
+npm run dev
+
+//terminal 2 -- client
+cd "e:/MY DOWNLOADS/Car Rental App/client"
+npm run dev

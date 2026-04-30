@@ -1,0 +1,1 @@
+import{d as s}from"./index-BEP5M1kW.js";const e=(a={})=>s.get("/cars",{params:a}),r=a=>s.get(`/cars/${a}`),o=a=>s.post("/cars",a),d=(a,t)=>s.put(`/cars/${a}`,t),p=a=>s.delete(`/cars/${a}`);export{r as a,o as c,p as d,e as f,d as u};
